@@ -1,7 +1,7 @@
 {
-    "surum":  "0.14.3",
+    "surum":  "0.15.0",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "D3AA85E8D5B2A32858B08A1207AC240FD4CAA4DE142B78FD4490A12190680803",
-    "boyut":  59796525,
-    "not":  "Sandik Yonetimi Parti v1.0.45 ile esitlendi; Pano, SECMEN LISTESI Excel dosyalari guncellenince kendiliginden tazeleniyor."
+    "sha256":  "0D34757EBE0AD3AA91185913C83CE4F8462B45AA8102A5CA955E0A16EDD5F0BF",
+    "boyut":  60382507,
+    "not":  "Pano haritası: yollar, zoom, sokak adları"
 }
