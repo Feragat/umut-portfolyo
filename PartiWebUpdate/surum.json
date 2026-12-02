@@ -1,7 +1,7 @@
 {
-    "surum":  "0.15.0",
+    "surum":  "0.18.0",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "0D34757EBE0AD3AA91185913C83CE4F8462B45AA8102A5CA955E0A16EDD5F0BF",
-    "boyut":  60382507,
-    "not":  "Pano haritası: yollar, zoom, sokak adları"
+    "sha256":  "7F8575546E40DEC49EAF09EB26870AE7D99BD4E769FF9515931A67741AA1E94F",
+    "boyut":  60403449,
+    "not":  "Pano haritasi A+B, uye analizi guncel uye klasorunden, PDF duzeltmesi"
 }
