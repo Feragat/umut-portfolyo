@@ -1,7 +1,7 @@
 {
-    "surum":  "0.18.0",
+    "surum":  "0.19.0",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "7F8575546E40DEC49EAF09EB26870AE7D99BD4E769FF9515931A67741AA1E94F",
-    "boyut":  60403449,
-    "not":  "Pano haritasi A+B, uye analizi guncel uye klasorunden, PDF duzeltmesi"
+    "sha256":  "677AF543C130524574D22946483524BC58C19FCA3F22367A796C6EA1A71C9928",
+    "boyut":  60418467,
+    "not":  "Sandik Yonetimi TC aktarimi, mahalle detay haritasi ve Pano harita performansi"
 }
