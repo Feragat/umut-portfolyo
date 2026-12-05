@@ -1,7 +1,7 @@
 {
-    "surum":  "0.19.0",
+    "surum":  "0.19.1",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "677AF543C130524574D22946483524BC58C19FCA3F22367A796C6EA1A71C9928",
-    "boyut":  60418467,
-    "not":  "Sandik Yonetimi TC aktarimi, mahalle detay haritasi ve Pano harita performansi"
+    "sha256":  "99B82D83C1C100D4B415E56B930A6C9291AAA408C301F6FCF569662F3FC95EDE",
+    "boyut":  60419448,
+    "not":  "Mahalle secilince sag panelde mahalle istatistikleri"
 }
