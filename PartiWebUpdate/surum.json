@@ -1,7 +1,7 @@
 {
-    "surum":  "0.19.1",
+    "surum":  "0.21.2",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "99B82D83C1C100D4B415E56B930A6C9291AAA408C301F6FCF569662F3FC95EDE",
-    "boyut":  60419448,
-    "not":  "Mahalle secilince sag panelde mahalle istatistikleri"
+    "sha256":  "A36DF014779D42AE58622F9CD7F87878C6F3A90E58D039B3D60FF384D05ACC06",
+    "boyut":  60467827,
+    "not":  "Kitap: PDF/Word ciktisi, kitap ici arama, yer imi/kaldigim yer, otomatik kayit, sayfaya git kutusu ve Icindekiler gezinme duzeltmesi"
 }
