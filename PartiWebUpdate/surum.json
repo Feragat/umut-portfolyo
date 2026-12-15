@@ -1,7 +1,7 @@
 {
-    "surum":  "0.21.2",
+    "surum":  "0.22.0",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "A36DF014779D42AE58622F9CD7F87878C6F3A90E58D039B3D60FF384D05ACC06",
-    "boyut":  60467827,
-    "not":  "Kitap: PDF/Word ciktisi, kitap ici arama, yer imi/kaldigim yer, otomatik kayit, sayfaya git kutusu ve Icindekiler gezinme duzeltmesi"
+    "sha256":  "EADF6E93ACEAE061F202658594142DE3D0DF93EFE24109902E5530702EF52472",
+    "boyut":  117127239,
+    "not":  "Bölge haritası: viewBox zoom ile net 6x zoom, kalıcı uydu karo önbelleği, gerçek Esri kabartmalı arazi/uydu farkı, kalın parlayan mahalle sınırı, bölge tıklama düzeltmesi, seçim karnesi ve #rozet kaldırıldı, açık tema paleti yenilendi."
 }
