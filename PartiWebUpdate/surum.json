@@ -1,7 +1,7 @@
 {
-    "surum":  "0.22.0",
+    "surum":  "0.22.1",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "EADF6E93ACEAE061F202658594142DE3D0DF93EFE24109902E5530702EF52472",
-    "boyut":  117127239,
-    "not":  "Bölge haritası: viewBox zoom ile net 6x zoom, kalıcı uydu karo önbelleği, gerçek Esri kabartmalı arazi/uydu farkı, kalın parlayan mahalle sınırı, bölge tıklama düzeltmesi, seçim karnesi ve #rozet kaldırıldı, açık tema paleti yenilendi."
+    "sha256":  "065FDCDE32DAB3F142F145466CF22BC9C8DB3DD421F92817C5A445DA5C932FCE",
+    "boyut":  117127296,
+    "not":  "Sol menu altindaki surum etiketi artik dinamik (sunucudan gelen surum); v0.22.0 sonrasi kucuk arayuz duzeltmesi."
 }
