@@ -1,7 +1,7 @@
 {
-    "surum":  "0.23.0",
+    "surum":  "0.23.2",
     "url":  "https://media.githubusercontent.com/media/Feragat/umut-portfolyo/main/PartiWebUpdate/PartiWeb.zip",
-    "sha256":  "33C2FA33B582D5D59C78C1C4DEAF18C7940508C83C9CD5C2D8B4CDBC0C4BAB68",
-    "boyut":  117160280,
-    "not":  "Sandık Yönetimi (mevcut ÇALIŞMA dosyasında eksik yuva doldurma, zorunlu mükerrer kontrolü), Ayarlar ekranı (tema, hesap, veri klasörleri, önbellek temizleme, güncelleme), YSK Verileri ekranı, Seçim Günü okul otomatik doldurma, Seçim Farkı filtre düzeni, Pano sadeleştirme ve Bölge Analizi kart tasarımı."
+    "sha256":  "F08C131DE498D290F16F076ABDFA69AA0B76B942528C6EF9B6B0E885E28612F0",
+    "boyut":  117397479,
+    "not":  "Başlangıç Bölge Haritası zoom/gezinme kasması giderildi; Veri Hazırla sekmesi varsayılan gizli (Ayarlar\u0027dan açılır); açık tema tonları (Sıcak Kağıt, Buz Mavisi, Taş Grafit); yazdırma ekranlarında yazıcı listesi düzeltmesi; Ayarlar bağımsızlık notu."
 }
