@@ -74,3 +74,15 @@ Portfolyo/
   verilirse tek görsel, ikisi de verilmezse eski harf thumbnail'ı kullanılır.
   `header_text.png` 420px'e küçültüldü; galeride `fit` sınıfı ile `object-fit: contain`
   uygulanıyor (geniş transparan görseller taşmadan sığıyor).
+
+## YSK alt sitesi (Ocak 2027)
+- **Yüreğir Seçim Portalı** Flutter Web sürümü bu deponun `YSK/` klasöründe yayınlanır:
+  `https://feragat.github.io/umut-portfolyo/YSK/`
+- Kaynak proje: `C:\Users\umut-\OneDrive\Desktop\Projeler\Mobil\YSK` (Android uygulamasıyla aynı kod tabanı).
+- Güncelleme: kaynak projede `flutter build web --release --base-href /umut-portfolyo/YSK/`
+  → `build\web\*` içeriğini bu depodaki `YSK\` klasörüne kopyala → commit + push.
+- `YSK/` klasörü elle düzenlenmez; derleme çıktısıdır. Portfolyo `index.html` / `js/main.js`
+  dosyalarından bağımsızdır, ayrı bir bağlantı kartı henüz eklenmedi.
+- Yayın herkese açıktır (şifre/erişim kısıtı yok); sitede yalnızca YSK açık verisi ve
+  paket içindeki üye özet sayıları bulunur (kişisel veri yok). Saha Defteri kayıtları
+  kullanıcının tarayıcısında (IndexedDB) tutulur, sunucuya gitmez.
