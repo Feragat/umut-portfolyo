@@ -86,3 +86,8 @@ Portfolyo/
 - Yayın herkese açıktır (şifre/erişim kısıtı yok); sitede yalnızca YSK açık verisi ve
   paket içindeki üye özet sayıları bulunur (kişisel veri yok). Saha Defteri kayıtları
   kullanıcının tarayıcısında (IndexedDB) tutulur, sunucuya gitmez.
+- **v1.30.0 (Ocak 2027):** Seçmen Analizi altına "İlk 3 Parti" kartı eklendi; Saha
+  menüsüne "Hane Ziyaretleri" ve "Rota Planı" sayfaları geldi. Tarayıcı veritabanı
+  `yuregir_secim_portali` sürüm 2'ye yükseltildi: `hane_ziyareti` ve `rota_plani`
+  depoları eklendi, eski kayıtlar (`onbellek`, `saha_notu`, `dosya`) korunur.
+  Hane/rota kayıtları da yalnızca kullanıcının tarayıcısında tutulur.
